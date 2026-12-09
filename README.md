@@ -73,6 +73,7 @@ Tools that take a task in natural language and edit a real repository.
 - [gpt-engineer](https://github.com/gpt-engineer-org/gpt-engineer) - Specify an app in plain English, get a codebase. Still the clearest illustration of the spec-to-repo loop, though general agents now do the same job with more context.
 - [Copilot CLI](https://github.com/github/copilot-cli) - GitHub's terminal agent; the natural pick if your org already standardizes on Copilot.
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - Kanban board for orchestrating several coding agents at once, each in its own worktree.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel with a separate Docker container and Git worktree per task and turns labeled GitHub issues into reviewable pull requests.
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) - Point Claude Code at other providers, with per-task model routing and cost control.
 
 <!--lint enable double-link-->
