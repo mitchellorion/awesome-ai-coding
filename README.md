@@ -134,6 +134,7 @@ Tools that take a task in natural language and edit a real repository.
 - [Stagehand](https://github.com/browserbase/stagehand) - Hybrid approach: deterministic Playwright where you can be, LLM steps where you can't.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turn any site into clean LLM-ready markdown, with crawling and structured extraction.
 - [OpenTUI](https://github.com/CodebuffAI/opentui) - TypeScript library for building terminal UIs; the renderer under several agent CLIs.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - MCP server that shares one cloud memory across Claude Code, Codex, Cursor and other Agents, across computers and sessions.
 
 ---
 
