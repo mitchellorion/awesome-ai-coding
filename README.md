@@ -63,6 +63,7 @@ Tools that take a task in natural language and edit a real repository.
 - [Goose](https://github.com/block/goose) - Block's local, extensible agent. Everything is an MCP extension, so it composes with your existing tooling.
 - [OpenHands](https://github.com/All-Hands-AI/OpenHands) - Formerly OpenDevin. Full agent platform you can self-host, with a browser sandbox for real end-to-end tasks.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop AI workspace that keeps project notes and acceptance criteria with repository work, then delivers code changes and verification through ProductDeveloper.
+- [Seele for Desktop](https://www.seeles.ai/download) - Edit gameplay scripts and game assets together in local Unity, Unreal Engine and Godot projects with an AI agent.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research-grade agent that turns issues into patches; the reference implementation behind a lot of SWE-bench work.
 - [Continue](https://github.com/continuedev/continue) - Open-source IDE assistant with custom autocomplete, chat and agent modes, wired to any model you like.
 - [Tabby](https://github.com/TabbyML/tabby) - Self-hosted, GPU-friendly coding assistant. The answer when code can't leave your network.
