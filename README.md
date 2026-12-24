@@ -130,6 +130,7 @@ Tools that take a task in natural language and edit a real repository.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Debug tool calls and schemas interactively instead of guessing.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Official GitHub tools: issues, PRs, code search, Actions.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Give agents a real browser with accessibility-tree snapshots instead of screenshots.
+- [Seele MCP](https://www.seeles.ai/mcp) - Lets a coding agent create a game build and tune the same project after a playtest.
 - [Browser Use](https://github.com/browser-use/browser-use) - Make any site scriptable by an agent; the most practical browser-automation layer today.
 - [Stagehand](https://github.com/browserbase/stagehand) - Hybrid approach: deterministic Playwright where you can be, LLM steps where you can't.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turn any site into clean LLM-ready markdown, with crawling and structured extraction.
