@@ -138,6 +138,7 @@ Tools that take a task in natural language and edit a real repository.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turn any site into clean LLM-ready markdown, with crawling and structured extraction.
 - [OpenTUI](https://github.com/CodebuffAI/opentui) - TypeScript library for building terminal UIs; the renderer under several agent CLIs.
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - MCP server that shares one cloud memory across Claude Code, Codex, Cursor and other Agents, across computers and sessions.
+- [MartLLM](https://martllm.com/docs/mcp?ref=agent:awesome-ai-coding) - Hosted MCP server that lets a coding agent look up what image, video, music, speech and chat models cost per call, then run the one it picks with one prepaid key (no free tier).
 
 ---
 
