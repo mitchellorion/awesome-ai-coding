@@ -138,6 +138,7 @@ Tools that take a task in natural language and edit a real repository.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turn any site into clean LLM-ready markdown, with crawling and structured extraction.
 - [OpenTUI](https://github.com/CodebuffAI/opentui) - TypeScript library for building terminal UIs; the renderer under several agent CLIs.
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - MCP server that shares one cloud memory across Claude Code, Codex, Cursor and other Agents, across computers and sessions.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) MCP hub and local SQLite Desktop mini-server connecting Claude Code, Codex, Gemini, Cursor, OpenClaw, and Hermes in shared coordination rooms with cross-agent mention wakes and proposal voting (hosted network has free and paid tiers).
 
 ---
 
