@@ -138,6 +138,7 @@ Tools that take a task in natural language and edit a real repository.
 - [Firecrawl](https://github.com/mendableai/firecrawl) - Turn any site into clean LLM-ready markdown, with crawling and structured extraction.
 - [OpenTUI](https://github.com/CodebuffAI/opentui) - TypeScript library for building terminal UIs; the renderer under several agent CLIs.
 - [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - MCP server that shares one cloud memory across Claude Code, Codex, Cursor and other Agents, across computers and sessions.
+- [claude-kk](https://github.com/kk43994/claude-kk) - Desktop setup client that configures a local Claude Code environment in one click, so first-time users sign in with their own Anthropic account instead of hand-editing config files.
 
 ---
 
